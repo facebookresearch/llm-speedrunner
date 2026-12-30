@@ -44,15 +44,14 @@ Different sets of records (records 1 – 11, records 12 – 18, and records 19 �
 # For records 1 – 11
 conda env create -f conda_envs/speedrunner-1-11/environment-1-11.yml
 conda activate record-1-11
-pip install -r pip_requirements-1-11.txt
+pip install -r conda_envs/speedrunner-1-11/pip_requirements-1-11.txt
 ```
 
 #### Records 12 – 18
 ```bash
-cd 
 conda env create -f conda_envs/speedrunner-12-18/environment-12-18.yml
 conda activate record-12-18
-pip install -r pip_requirements-12-18.txt
+pip install -r conda_envs/speedrunner-12-18/pip_requirements-12-18.txt
 ```
 
 #### Records 19 – 21
